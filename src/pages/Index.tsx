@@ -11,7 +11,7 @@ const EDUCATION = [
   {
     title: "Diploma in Computer Engineering",
     place: "Vidyalankar Polytechnic, Mumbai",
-    detail: "",
+    detail: "83%",
   },
   {
     title: "Schooling",
@@ -138,7 +138,10 @@ const Index = () => {
       {/* Footer */}
       <footer className="py-12 border-t border-border">
         <div className="container mx-auto px-6 text-center">
-          <p className="text-muted-foreground text-sm">
+          <a href="mailto:adityaingle39@gmail.com" className="text-primary hover:underline text-sm font-medium">
+            adityaingle39@gmail.com
+          </a>
+          <p className="text-muted-foreground text-sm mt-2">
             © {new Date().getFullYear()} Aditya Ingle · Built with React &amp; Tailwind
           </p>
         </div>
